@@ -12,13 +12,7 @@ burger.addEventListener('click', () => setMenu(!navLinks.classList.contains('is-
 navLinks.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
 
-// Scroll paytida menyu ostiga chiziq
-const nav = document.querySelector('.nav');
-const onScroll = () => nav.classList.toggle('is-scrolled', window.scrollY > 10);
-window.addEventListener('scroll', onScroll, { passive: true });
-onScroll();
-
-// Ko'rinishga kirganda paydo bo'lish animatsiyasi
+// Ko'rinishga kirganda paydo bo'lish (ko'nikma chiziqlari ham shu bilan to'ladi)
 const revealEls = document.querySelectorAll('.reveal');
 if ('IntersectionObserver' in window) {
   const io = new IntersectionObserver((entries) => {
@@ -37,7 +31,7 @@ if ('IntersectionObserver' in window) {
 // Joriy yil
 document.getElementById('year').textContent = new Date().getFullYear();
 
-// Aloqa formasi: server yo'q, shuning uchun xabar email ilovasi orqali yuboriladi
+// Qayta aloqa formasi: server yo'q, xabar email ilovasi orqali yuboriladi
 const form = document.getElementById('contactForm');
 const note = document.getElementById('formNote');
 const EMAIL = 'sherzod@flakon.uz';
@@ -52,14 +46,14 @@ form.addEventListener('submit', (e) => {
   });
 
   if (firstInvalid) {
-    note.textContent = "Iltimos, belgilangan maydonlarni to'ldiring.";
+    note.textContent = "Iltimos, * belgili maydonlarni to'ldiring.";
     note.className = 'form__note is-error';
     firstInvalid.focus();
     return;
   }
 
   const data = new FormData(form);
-  const subject = `Saytdan xabar: ${data.get('name')}`;
+  const subject = `Saytdan so'rov: ${data.get('name')}`;
   const body = [
     `Ism: ${data.get('name')}`,
     `Telefon: ${data.get('phone')}`,

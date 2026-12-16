@@ -5,192 +5,220 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sherzod Abdullaev — Savdo mutaxassisi, Flakon.uz asoschisi</title>
   <meta name="description" content="Sherzod Abdullaev — 20 yillik tajribaga ega savdo mutaxassisi va Flakon.uz asoschisi. B2B savdo, muzokaralar va mijozlar bazasini kengaytirish." />
+  <meta name="theme-color" content="#009FAC" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
 
-  <!-- ============ NAV ============ -->
-  <header class="nav" id="top">
-    <div class="container nav__inner">
-      <a href="#top" class="logo" aria-label="Bosh sahifa">
-        <span class="logo__mark">SA</span>
-        <span class="logo__text">Sherzod.</span>
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="top">
+    <a href="#top" class="brand" aria-label="Bosh sahifa">
+      <span class="brand__mark">S</span>
+    </a>
+    <div class="topbar">
+      <span class="topbar__title">SAVDO MUTAXASSISI · FLAKON.UZ ASOSCHISI</span>
+      <a class="topbar__phone" href="tel:+998911626524">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+        +998 91 162 65 24
       </a>
-      <nav class="nav__links" id="navLinks" aria-label="Asosiy menyu">
-        <a href="#about">Men haqimda</a>
-        <a href="#skills">Ko'nikmalar</a>
-        <a href="#experience">Tajriba</a>
-        <a href="#contact" class="btn btn--primary nav__cta-mobile">Bog'lanish <span aria-hidden="true">→</span></a>
-      </nav>
-      <a href="#contact" class="btn btn--primary nav__cta">Bog'lanish <span aria-hidden="true">→</span></a>
-      <button class="burger" id="burger" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="navLinks">
-        <span></span><span></span><span></span>
-      </button>
     </div>
+    <nav class="nav" id="navLinks" aria-label="Asosiy menyu">
+      <a href="#about">MEN HAQIMDA</a>
+      <a href="#skills">KO'NIKMALAR</a>
+      <a href="#experience">TAJRIBA</a>
+      <a href="#contact">KONTAKTLAR</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
   </header>
 
   <main>
-    <!-- ============ HERO ============ -->
-    <section class="hero">
-      <div class="container hero__inner">
-        <div class="hero__text">
-          <span class="badge"><span class="badge__dot"></span>Yangi hamkorliklarga ochiqman</span>
-          <h1 class="hero__title">Savdoni<br /><span class="text-orange">raqamlar</span> bilan<br />o'stiraman.</h1>
-          <p class="hero__sub">Men Sherzod Abdullaev — 20 yillik tajribaga ega savdo mutaxassisi va Flakon.uz asoschisiman. B2B savdo, muzokaralar va mijozlar bazasini kengaytirish orqali kompaniyalar daromadini oshiraman.</p>
-          <div class="hero__ctas">
-            <a href="#contact" class="btn btn--accent">Bog'lanish <span aria-hidden="true">→</span></a>
-            <a href="#experience" class="btn btn--outline">Tajribam bilan tanishing</a>
-          </div>
-        </div>
-
-        <div class="hero__visual" aria-hidden="true">
-          <div class="hero__glow"></div>
-          <div class="hero__photo">
-            <!-- Rasmingizni qo'yish uchun: images/sherzod.jpg faylini qo'shing va pastdagi img qatorini izohdan chiqaring -->
-            <!-- <img src="images/sherzod.jpg" alt="Sherzod Abdullaev" /> -->
-            <div class="hero__photo-placeholder"><span>📷</span>Rasmingiz</div>
-          </div>
-          <svg class="hero__star" viewBox="0 0 100 100"><polygon points="50,2 58,30 84,16 70,42 98,50 70,58 84,84 58,70 50,98 42,70 16,84 30,58 2,50 30,42 16,16 42,30"/></svg>
-          <div class="hero__square"></div>
-          <div class="stat stat--float stat--a bg-lime">
-            <strong>2006</strong><span>Flakon.uz asoschisi</span>
-          </div>
-          <div class="stat stat--float stat--b bg-sky">
-            <strong>20 yil</strong><span>savdo sohasida tajriba</span>
-          </div>
-        </div>
+    <!-- ============ HERO: diagonal panels ============ -->
+    <section class="hero" aria-label="Asosiy yo'nalishlar">
+      <div class="panels">
+        <a href="#skills" class="panel panel--1"><span class="panel__label">B2B SAVDO</span></a>
+        <a href="#skills" class="panel panel--2"><span class="panel__label">MUZOKARALAR</span></a>
+        <a href="#experience" class="panel panel--3"><span class="panel__label">FLAKON.UZ<br />ASOSCHISI</span></a>
+        <a href="#skills" class="panel panel--4"><span class="panel__label">MIJOZLAR BILAN<br />ISHLASH</span></a>
+        <a href="#skills" class="panel panel--5"><span class="panel__label">JAMOA<br />BOSHQARUVI</span></a>
+      </div>
+      <div class="hero__actions">
+        <a href="#contact" class="btn btn--primary">Taklif yuborish</a>
+        <a href="https://t.me/Muhammad_Sherzod" target="_blank" rel="noopener" class="btn btn--outline">Bog'lanish</a>
       </div>
     </section>
 
-    <!-- ============ MARQUEE ============ -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee__track">
-        <span>B2B SAVDO</span><i>✦</i><span class="lime">MUZOKARALAR</span><i>✦</i><span>CRM</span><i>✦</i><span class="lime">MIJOZLAR BAZASI</span><i>✦</i><span>KPI</span><i>✦</i><span class="lime">JAMOA BOSHQARUVI</span><i>✦</i>
-        <span>B2B SAVDO</span><i>✦</i><span class="lime">MUZOKARALAR</span><i>✦</i><span>CRM</span><i>✦</i><span class="lime">MIJOZLAR BAZASI</span><i>✦</i><span>KPI</span><i>✦</i><span class="lime">JAMOA BOSHQARUVI</span><i>✦</i>
+    <!-- ============ INTRO ============ -->
+    <section class="intro">
+      <div class="container center">
+        <p class="eyebrow reveal">SAVDO MUTAXASSISI <i></i> FLAKON.UZ ASOSCHISI</p>
+        <h1 class="intro__title reveal">SHERZOD ABDULLAEV</h1>
+        <p class="intro__sub reveal">20 yillik tajribaga ega savdo mutaxassisi. B2B savdo, muzokaralar va mijozlar bazasini kengaytirish orqali kompaniyalar daromadini oshiraman.</p>
+        <div class="intro__facts reveal">
+          <span class="fact"><b>20+</b> yillik tajriba</span>
+          <span class="fact"><b>2006</b> yildan beri Flakon.uz</span>
+          <span class="fact"><b>B2B</b> savdo va muzokaralar</span>
+        </div>
       </div>
-    </div>
+    </section>
 
     <!-- ============ ABOUT ============ -->
-    <section class="section" id="about">
-      <div class="container">
-        <div class="about__top">
-          <div>
-            <div class="label reveal"><span class="label__num bg-yellow">01</span>MEN HAQIMDA</div>
-            <h2 class="h2 reveal">Mijoz ehtiyojini tushunaman, savdoni tizimga solaman.</h2>
-          </div>
-          <div class="about__text reveal">
-            <p>Savdo — bu shunchaki mahsulot sotish emas, balki ishonchli munosabat qurish. 2006 yilda Flakon.uz kompaniyasini tashkil etib, savdo tizimi, jamoa va hamkorlar tarmog'ini noldan qurdim.</p>
-            <p>Maqsadim — har bir kompaniya uchun aniq raqamlarga asoslangan, takrorlanuvchi va o'sib boruvchi savdo tizimini yaratish.</p>
-            <p class="signature">— Sherzod Abdullaev</p>
+    <section class="section section--tint" id="about">
+      <div class="container about">
+        <div class="about__photo reveal">
+          <!-- Rasmingizni qo'yish uchun: images/sherzod.jpg faylini qo'shing va pastdagi img qatorini izohdan chiqaring -->
+          <!-- <img src="images/sherzod.jpg" alt="Sherzod Abdullaev" /> -->
+          <div class="about__placeholder">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5zm0 2c-4.4 0-8 2.2-8 5v1h16v-1c0-2.8-3.6-5-8-5z"/></svg>
+            <span>Rasmingiz</span>
           </div>
         </div>
-        <div class="stats stats--two">
-          <div class="stat bg-yellow reveal"><strong>20+</strong><span>yillik savdo tajribasi</span></div>
-          <div class="stat bg-pink reveal"><strong>2006</strong><span>Flakon.uz tashkil etilgan yil</span></div>
+        <div class="about__text">
+          <span class="pill reveal">MEN HAQIMDA</span>
+          <h2 class="h2 reveal">MIJOZ EHTIYOJINI TUSHUNAMAN, SAVDONI TIZIMGA SOLAMAN</h2>
+          <p class="reveal">Savdo — bu shunchaki mahsulot sotish emas, balki ishonchli munosabat qurish. 2006 yilda Flakon.uz kompaniyasini tashkil etib, savdo tizimi, jamoa va hamkorlar tarmog'ini noldan qurdim.</p>
+          <p class="reveal">Maqsadim — har bir kompaniya uchun aniq raqamlarga asoslangan, takrorlanuvchi va o'sib boruvchi savdo tizimini yaratish.</p>
+          <a href="#contact" class="btn btn--primary reveal">Taklif yuborish</a>
         </div>
       </div>
     </section>
 
-    <!-- Natijalar va Mijozlar fikri bo'limlari haqiqiy ma'lumotlar tayyor bo'lganda qo'shiladi (dizayn Figma faylida bor). -->
-
     <!-- ============ SKILLS ============ -->
-    <section class="section section--white" id="skills">
+    <section class="section" id="skills">
       <div class="container">
-        <div class="label reveal"><span class="label__num bg-yellow">02</span>KO'NIKMALAR</div>
-        <h2 class="h2 reveal">Savdoda kuchli tomonlarim.</h2>
+        <div class="center">
+          <span class="pill reveal">KO'NIKMALAR</span>
+          <h2 class="h2 reveal">SAVDODA KUCHLI TOMONLARIM</h2>
+          <p class="lead reveal">Yillar davomida to'plangan amaliy tajriba va bilimlar.</p>
+        </div>
         <div class="skills">
-          <div class="bars reveal">
-            <h3>Asosiy kompetensiyalar</h3>
-            <div class="bar" style="--p:95%; --c:var(--orange)"><div class="bar__top"><span>Muzokaralar olib borish</span><b>95%</b></div><div class="bar__track"><div class="bar__fill"></div></div></div>
-            <div class="bar" style="--p:92%; --c:var(--lime)"><div class="bar__top"><span>B2B savdo va bitimlarni yopish</span><b>92%</b></div><div class="bar__track"><div class="bar__fill"></div></div></div>
-            <div class="bar" style="--p:88%; --c:var(--sky)"><div class="bar__top"><span>Mijozlar bilan munosabat (CRM)</span><b>88%</b></div><div class="bar__track"><div class="bar__fill"></div></div></div>
-            <div class="bar" style="--p:85%; --c:var(--pink)"><div class="bar__top"><span>Savdo jamoasini boshqarish</span><b>85%</b></div><div class="bar__track"><div class="bar__fill"></div></div></div>
-            <div class="bar" style="--p:80%; --c:var(--yellow)"><div class="bar__top"><span>Bozor tahlili va rejalashtirish</span><b>80%</b></div><div class="bar__track"><div class="bar__fill"></div></div></div>
-          </div>
-          <div class="skills__side">
-            <div class="card bg-yellow reveal">
-              <h3>Vositalar va dasturlar</h3>
-              <div class="chips">
-                <span class="chip">amoCRM</span><span class="chip">Bitrix24</span><span class="chip">1C</span><span class="chip">Excel / Google Sheets</span><span class="chip">Power BI</span><span class="chip">Telegram Business</span><span class="chip">LinkedIn Sales</span>
-              </div>
+          <article class="skill reveal" style="--p:95%">
+            <div class="skill__head"><span class="skill__icon">MZ</span><h3>Muzokaralar olib borish</h3><b>95%</b></div>
+            <div class="bar"><div class="bar__fill"></div></div>
+          </article>
+          <article class="skill reveal" style="--p:92%">
+            <div class="skill__head"><span class="skill__icon">B2B</span><h3>B2B savdo va bitimlarni yopish</h3><b>92%</b></div>
+            <div class="bar"><div class="bar__fill"></div></div>
+          </article>
+          <article class="skill reveal" style="--p:88%">
+            <div class="skill__head"><span class="skill__icon">CRM</span><h3>Mijozlar bilan munosabat</h3><b>88%</b></div>
+            <div class="bar"><div class="bar__fill"></div></div>
+          </article>
+          <article class="skill reveal" style="--p:85%">
+            <div class="skill__head"><span class="skill__icon">JB</span><h3>Savdo jamoasini boshqarish</h3><b>85%</b></div>
+            <div class="bar"><div class="bar__fill"></div></div>
+          </article>
+          <article class="skill reveal" style="--p:80%">
+            <div class="skill__head"><span class="skill__icon">BT</span><h3>Bozor tahlili va rejalashtirish</h3><b>80%</b></div>
+            <div class="bar"><div class="bar__fill"></div></div>
+          </article>
+          <article class="skill skill--chips reveal">
+            <div class="skill__head"><span class="skill__icon">⚙</span><h3>Vositalar</h3></div>
+            <div class="chips">
+              <span class="chip">amoCRM</span><span class="chip">Bitrix24</span><span class="chip">1C</span><span class="chip">Excel</span><span class="chip">Power BI</span><span class="chip">Telegram Business</span>
             </div>
-            <div class="card bg-pink reveal">
-              <h3>Shaxsiy sifatlar</h3>
-              <div class="chips">
-                <span class="chip">Ishontira olish</span><span class="chip">Faol tinglash</span><span class="chip">Stressga chidamlilik</span><span class="chip">Liderlik</span><span class="chip">Natijaga yo'naltirilganlik</span><span class="chip">Tez o'rganish</span>
-              </div>
-            </div>
-          </div>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- ============ EXPERIENCE ============ -->
-    <section class="section section--violet" id="experience">
-      <div class="container exp">
-        <div class="exp__intro">
-          <div class="label label--light reveal"><span class="label__num bg-yellow">03</span>ISH TAJRIBASI</div>
-          <h2 class="h2 text-white reveal">Bosib o'tgan yo'lim.</h2>
-          <p class="exp__lead reveal">Har bir bosqichda yangi bozor, yangi jamoa va yangi rekordlar.</p>
+    <section class="section section--tint" id="experience">
+      <div class="container">
+        <div class="center">
+          <span class="pill reveal">ISH TAJRIBASI</span>
+          <h2 class="h2 reveal">BOSIB O'TGAN YO'LIM</h2>
         </div>
-        <div class="timeline reveal">
-          <div class="tl-item">
-            <span class="tl-item__year">2006 — hozir</span>
-            <div>
+        <article class="job reveal">
+          <div class="job__side">
+            <span class="job__logo">F</span>
+            <span class="job__years">2006 — HOZIR</span>
+          </div>
+          <div class="job__body">
+            <div class="job__top">
               <h3>Ta'sischi va rahbar</h3>
-              <p class="tl-item__company"><a href="https://flakon.uz" target="_blank" rel="noopener">Flakon.uz</a></p>
-              <p>2006 yilda Flakon.uz kompaniyasini tashkil etdim: savdo tizimi, jamoa va hamkorlar tarmog'ini noldan qurib, kompaniyani bozorda ishonchli brendga aylantirdim.</p>
+              <a class="tag" href="https://flakon.uz" target="_blank" rel="noopener">Flakon.uz ↗</a>
             </div>
+            <p>2006 yilda Flakon.uz kompaniyasini tashkil etdim: savdo tizimi, jamoa va hamkorlar tarmog'ini noldan qurib, kompaniyani bozorda ishonchli brendga aylantirdim.</p>
+            <p class="job__note">Flakon.uz — parfyumeriya, kosmetika, maishiy kimyo va tibbiyot uchun plastik qadoqlarni ishlab chiqaruvchi o'zbek kompaniyasi.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="section section--cta">
+      <div class="container">
+        <div class="cta reveal">
+          <div>
+            <h2>BIRGA ISHLAYMIZMI?</h2>
+            <p>Hamkorlik, konsultatsiya yoki ish taklifi bo'yicha yozing — 24 soat ichida javob beraman.</p>
+          </div>
+          <div class="cta__btns">
+            <a href="#contact" class="btn btn--primary">Taklif yuborish</a>
+            <a href="https://t.me/Muhammad_Sherzod" target="_blank" rel="noopener" class="btn btn--outline">Bog'lanish</a>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ============ CONTACT ============ -->
-    <section class="section section--contact" id="contact">
-      <div class="container">
-        <div class="contact">
-          <div class="contact__info">
-            <div class="label reveal"><span class="label__num bg-white">04</span>BOG'LANISH</div>
-            <h2 class="contact__title">Keling, savdongizni birga o'stiramiz!</h2>
-            <p class="contact__lead">Hamkorlik, konsultatsiya yoki ish taklifi bo'yicha yozing — 24 soat ichida javob beraman.</p>
-            <ul class="contact__list">
-              <li><a href="tel:+998911626524"><span class="ci">☎</span><span><small>Telefon</small><b>+998 91 162 65 24</b></span></a></li>
-              <li><a href="https://t.me/Muhammad_Sherzod" target="_blank" rel="noopener"><span class="ci">✈</span><span><small>Telegram</small><b>@Muhammad_Sherzod</b></span></a></li>
-              <li><a href="mailto:sherzod@flakon.uz"><span class="ci">✉</span><span><small>Email</small><b>sherzod@flakon.uz</b></span></a></li>
-            </ul>
+    <section class="contact" id="contact">
+      <div class="container contact__inner">
+        <h2 class="contact__title">QAYTA ALOQA</h2>
+        <form class="form" id="contactForm" novalidate>
+          <div class="form__row">
+            <label><span>*ISM</span><input type="text" name="name" placeholder="Ism" required /></label>
+            <label><span>*TELEFON RAQAM</span><input type="tel" name="phone" placeholder="Telefon raqam" required /></label>
           </div>
-          <form class="form" id="contactForm" novalidate>
-            <h3>Xabar qoldiring</h3>
-            <label>Ismingiz<input type="text" name="name" placeholder="Ismingizni yozing" required /></label>
-            <label>Telefon raqam<input type="tel" name="phone" placeholder="+998 __ ___ __ __" required /></label>
-            <label>Kompaniya<input type="text" name="company" placeholder="Kompaniya nomi" /></label>
-            <label>Xabar<textarea name="message" rows="4" placeholder="Qanday yordam bera olaman?" required></textarea></label>
-            <button type="submit" class="btn btn--primary btn--block">Yuborish <span aria-hidden="true">→</span></button>
+          <label><span>KOMPANIYA <small>(IXTIYORIY)</small></span><input type="text" name="company" placeholder="Kompaniya nomi" /></label>
+          <label><span>*XABAR</span><textarea name="message" rows="6" placeholder="Xabaringizni kiriting..." required></textarea></label>
+          <div class="form__foot">
             <p class="form__note" id="formNote" role="status"></p>
-          </form>
-        </div>
+            <button type="submit" class="btn btn--primary btn--square">SO'ROV YUBORISH</button>
+          </div>
+        </form>
       </div>
     </section>
   </main>
 
   <!-- ============ FOOTER ============ -->
   <footer class="footer">
-    <div class="container">
-      <p class="footer__big">SHERZOD ABDULLAEV</p>
-      <div class="footer__bottom">
-        <p>© <span id="year">2026</span> Sherzod Abdullaev. Barcha huquqlar himoyalangan.</p>
-        <div class="footer__links">
-          <a href="https://t.me/Muhammad_Sherzod" target="_blank" rel="noopener">Telegram</a>
-          <a href="https://flakon.uz" target="_blank" rel="noopener">Flakon.uz</a>
-          <a href="#top">Yuqoriga ↑</a>
-        </div>
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="footer__logo"><span class="brand__mark brand__mark--sm">S</span>Sherzod Abdullaev</div>
+        <p>Savdo mutaxassisi va Flakon.uz asoschisi. B2B savdo, muzokaralar va mijozlar bilan ishlash.</p>
+        <a href="#contact" class="btn btn--dark">Taklif yuborish</a>
+      </div>
+      <div>
+        <h4>Bo'limlar</h4>
+        <a href="#about">Men haqimda</a>
+        <a href="#skills">Ko'nikmalar</a>
+        <a href="#experience">Tajriba</a>
+        <a href="#contact">Qayta aloqa</a>
+      </div>
+      <div>
+        <h4>Kompaniya</h4>
+        <a href="https://flakon.uz" target="_blank" rel="noopener">Flakon.uz</a>
+      </div>
+      <div>
+        <h4>Kontaktlar</h4>
+        <a href="tel:+998911626524">+998 91 162 65 24</a>
+        <a href="https://t.me/Muhammad_Sherzod" target="_blank" rel="noopener">Telegram: @Muhammad_Sherzod</a>
+        <a href="mailto:sherzod@flakon.uz">sherzod@flakon.uz</a>
       </div>
     </div>
+    <p class="footer__copy">© <span id="year">2026</span> Sherzod Abdullaev. Barcha huquqlar himoyalangan.</p>
   </footer>
+
+  <!-- Floating Telegram -->
+  <a class="float-tg" href="https://t.me/Muhammad_Sherzod" target="_blank" rel="noopener" aria-label="Telegram orqali yozish">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.8 19c-.2 1-.8 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.8 8.8-8c.4-.3-.1-.5-.6-.2L6.7 12.8 2 11.3c-1-.3-1-1 .2-1.5L20.6 2.7c.9-.3 1.6.2 1.3 1.6z"/></svg>
+  </a>
 
   <script src="js/main.js"></script>
 </body>
